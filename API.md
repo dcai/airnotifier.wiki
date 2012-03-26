@@ -44,7 +44,7 @@ Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
     Accept:application/json
-    Host:localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
+    Host:localhost:8000
     X-AN-APP-ID: 2
     X-AN-APP-KEY: XXX
 
