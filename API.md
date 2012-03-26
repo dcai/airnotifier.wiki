@@ -1,8 +1,10 @@
 ## Send Notifications
 
 ### Request (POST)
+Request URL: http://localhost:8000/notifications/
+
     Accept:application/json
-    Host:localhost:8000/notifications/
+    Host:localhost:8000
     X-AN-APP-ID: 2
     X-AN-APP-KEY: XXX
 
@@ -20,9 +22,10 @@
 ## Add Tokens
 
 ### Request (POST)
+Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
     Accept:application/json
-    Host:localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
+    Host:localhost:8000
     X-AN-APP-ID: 2
     X-AN-APP-KEY: XXX
 
@@ -38,6 +41,7 @@
 ## Delete Tokens
 
 ### Request (DELETE)
+Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
     Accept:application/json
     Host:localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
