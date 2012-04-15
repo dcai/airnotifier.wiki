@@ -1,12 +1,12 @@
 ## Send Notifications
 
-### Request (POST)
-Request URL: http://localhost:8000/notifications/
+### POST
+URL: http://localhost:8000/notifications/
 
     Accept:application/json
     Host:localhost:8000
-    X-AN-APP-ID: 2
-    X-AN-APP-KEY: XXX
+    X-AN-APP-NAME: moodle
+    X-AN-APP-KEY: XXXXXXXXXXXX
 
     alert=notification+message&token=xxxxxxxxxxxxxxxxxxxxxxxx
 
@@ -21,13 +21,13 @@ Request URL: http://localhost:8000/notifications/
 
 ## Add Tokens
 
-### Request (POST)
+### POST
 Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
     Accept:application/json
     Host:localhost:8000
-    X-AN-APP-ID: 2
-    X-AN-APP-KEY: XXX
+    X-AN-APP-NAME: moodle
+    X-AN-APP-KEY: XXXXXXXXXXXX
 
 ### Response
 
@@ -45,7 +45,7 @@ Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
     Accept:application/json
     Host:localhost:8000
-    X-AN-APP-ID: 2
+    X-AN-APP-NAME: moodle
     X-AN-APP-KEY: XXX
 
 ### Response
