@@ -4,6 +4,10 @@
     - Registering token on AirNotifier: Send POST HTTP request to http://server.name/tokens with app name (it's moodle) and app access key in HTTP header, and token in HTTP body
     - Registering token on Moodle: Sending user ID and token, this should be done by new web service, we probably need a new table to record user tokens, NOTE, user may has multi mobile devices, so it's one-many relationship
 
+- AirNotifier will issue access key to moodle installations, they share one app name: moodle, we need an admin panel in moodle to set this access key, this access keys only allow sending notifications and broadcasts, they don't have permission to register tokens, we only allow tokens being registered from mobile devices
+
+- iPhone app use a separate access key, which will be used to register device token
+
 - So we got user's device tokens in Moodle database, when somethings happened, for instance, a new instant massage sent to a user who has mobile device registered. We will look for messaging processor in Moodle, this message processor is in charge of sending push notification request to AirNotifier, it will sned POST HTTP request to http://server.name/notification with token and message digest in HTTP body, app name (it's moodle) and access key in http header
     - The message processor should a new output type message plugin besides email, jabber and and popup
     - In user settings page, user should have options to choose whether or not to send notification to certain devices.
