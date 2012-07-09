@@ -46,9 +46,9 @@ sudo /sbin/iptables-restore < /etc/iptables.up.rules
 ### Start AirNotifier app
 ```
 sudo python airnotifier.py
-
-Note: to start the server in the background (so the server doesn't get kill once the terminal is closed) add '&' at the end of the command line. However you'll lose the log (I know you can redirect with >, but I didn't make it work yet). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
 ```
+Note: to start the server in the background (so the server doesn't get kill once the terminal is closed) add '&' at the end of the command line. However you'll lose the log (I know you can redirect with >, but I didn't make it work yet). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
+
 
 ### Try it out
 In your browser: http://YOUR_SERVER_IP:8801
