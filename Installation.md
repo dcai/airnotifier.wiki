@@ -45,9 +45,9 @@ sudo /sbin/iptables-restore < /etc/iptables.up.rules
 
 ### Start AirNotifier app
 ```
-sudo python airnotifier.py
+sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.log &
 ```
-Note: to start the server in the background (so the server doesn't get kill once the terminal is closed) add '&' at the end of the command line. However you'll lose the log (I know you can redirect with >, but I didn't make it work yet). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
+Note: the server will start in the background (so the server doesn't get kill once the terminal is closed) . The log will be saved in airnotifier.log (you want a cron to clean it time to time as it's currently dev logging). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
 
 
 ### Try it out
