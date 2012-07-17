@@ -49,6 +49,10 @@ sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.log &
 ```
 Note: the server will start in the background (so the server doesn't get kill once the terminal is closed) . The log will be saved in airnotifier.log (you want a cron to clean it time to time as it's currently dev logging). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
 
+Alternative to find the process running it:
+```
+ps -e | grep 'airnotifier\|PID'
+```
 
 ### Try it out
 In your browser: http://YOUR_SERVER_IP:8801
