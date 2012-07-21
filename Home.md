@@ -1,3 +1,6 @@
 Welcome to the airnotifier wiki!
 
-Access the [docs menu](https://github.com/dongsheng/airnotifier/wiki/_pages)
+* [Deployment](https://github.com/dongsheng/airnotifier/wiki/Deployment)
+* [Installation](https://github.com/dongsheng/airnotifier/wiki/Installation)
+* [Design](https://github.com/dongsheng/airnotifier/wiki/Specification)
+* [API](https://github.com/dongsheng/airnotifier/wiki/API)
