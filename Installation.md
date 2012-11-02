@@ -25,8 +25,16 @@ sudo mkdir /var/airnotifier/files
 ### Git clone AirNotifier app
 ```
 cd ~/MYSELF/
-git clone git://github.com/dongsheng/airnotifier.git ./airnotifier
-sudo python install.py
+git clone git://github.com/dongsheng/airnotifier.git airnotifier
+```
+
+### Setup AirNotifier
+
+Copy airnotifier.conf-sample to airnotifier.conf, and change the settings accorddingly.
+
+Run the command below to set up the initial admin user:
+```
+python install.py
 ```
 
 ### Set up IPTables rules
