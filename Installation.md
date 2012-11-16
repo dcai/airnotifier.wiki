@@ -59,7 +59,7 @@ Note: the server will start in the background (so the server doesn't get kill on
 
 Alternative to find the process running it:
 ```
-ps -e | grep 'airnotifier\|PID'
+ps -ef | grep python
 ```
 
 ### Try it out
