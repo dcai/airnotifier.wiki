@@ -9,6 +9,7 @@ sudo easy_install -U pip
 sudo pip install --upgrade pip
 sudo pip install --upgrade virtualenv
 sudo pip install tornado
+sudo pip install torndb
 sudo pip install pymongo
 ```
 
