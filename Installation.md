@@ -9,7 +9,6 @@ sudo easy_install -U pip
 sudo pip install --upgrade pip
 sudo pip install --upgrade virtualenv
 sudo pip install tornado
-sudo pip install torndb
 sudo pip install pymongo
 ```
 
@@ -28,6 +27,8 @@ sudo mkdir /var/airnotifier/files
 ```
 cd ~/MYSELF/
 git clone git://github.com/dongsheng/airnotifier.git airnotifier
+cd airnotifier
+sudo pip install -r requirements.txt
 ```
 
 ### Setup AirNotifier
