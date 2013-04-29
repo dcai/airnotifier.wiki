@@ -40,7 +40,7 @@ python install.py
 
 ### Set up IPTables rules
 ```
-vim /etc/iptables.up.rules
+sudo vim /etc/iptables.up.rules
 ```
 Add:
 ```
