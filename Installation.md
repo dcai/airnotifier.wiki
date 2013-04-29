@@ -5,6 +5,7 @@
 ### Install Python packages
 ```
 sudo apt-get install python-pip python-dev build-essential
+sudo easy_install -U pip # Optional: it's useful when you have some issue like "pkg_resources.DistributionNotFound: pip==1.1"
 sudo pip install --upgrade pip
 sudo pip install --upgrade virtualenv
 sudo pip install tornado
