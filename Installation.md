@@ -1,3 +1,6 @@
+## Recommandations
+It's highly recommended to setup [Isolated Python Environments](Isolated Python Environments) instead of installing python packages in system level.
+
 ## Debian / Ubuntu
 
 (Credits to [Jerome Mouneyrac](https://github.com/mouneyrac))
