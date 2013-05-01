@@ -124,3 +124,7 @@ python airnotifier.py
 ```
 
 3. The setup process is similar to the one explained for Ubuntu.
+
+## Testing that it works
+1. Create some keys
+2. Do some curl calls
