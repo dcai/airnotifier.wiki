@@ -31,7 +31,7 @@ sudo pip install -r requirements.txt
 
 ### Setup AirNotifier
 
-Copy airnotifier.conf-sample to airnotifier.conf, and change the settings accorddingly.
+Copy ```airnotifier.conf-sample``` to ```airnotifier.conf```, and change the settings accorddingly.
 
 Run the command below to set up the initial admin user:
 ```
@@ -67,13 +67,13 @@ ps -ef | grep python
 
 1. In your browser: http://YOUR_SERVER_IP:8801 - Connect as admin/admin
 2. Create a new application
-3. In the application page you need to upload the certificate + key. Follow the steps indicated in developer.apple.com to create a new Development Push Notification certificate. To summarize, in keychain you'll create a Signing Request file (it will also generate a public and private key) and upload it to developer.apple.com.
-4. Download the generated apnscertificate.cer and double click on it to install it in keychain.
-5. Convert the apnscertificate.cer file into apnscertificate.pem file
+3. In the application page you need to upload the certificate + key. Follow the steps indicated in [developer.apple.com](http://developer.apple.com) to create a new **Development Push Notification certificate**. To summarize, in keychain you'll create a signing request file (it will also generate a public and private key) and upload it to [developer.apple.com](http://developer.apple.com).
+4. Download the generated ```apnscertificate.cer``` and double click on it to install it in keychain.
+5. Convert the ```apnscertificate.cer``` file into ```apnscertificate.pem``` file
 ```
 openssl x509 -in apnscertificate.cer -inform der -out apnscertificate.pem
 ```
-6. From keychain export the private key in privatekey.p12 (you'll need to enter an export password). This private key has for name what you enter as "Common name" in during the signing request generation,
+6. From keychain export the private key in ```privatekey.p12``` (you'll need to enter an export password). This private key has for name what you enter as "Common name" in during the signing request generation,
 7. Extract the key from this p12 file:
 ```
 openssl pkcs12 -in privatekey.p12 -nocerts -out privatekey.key
@@ -83,13 +83,13 @@ You'll have to enter the export password and add a new PEM phrase.
 ```
 openssl rsa -in privatekey.key -out privatekey.key
 ```
-9. Upload both apnscertificate.pem and privatekey.key to Airnotifier.
+9. Upload both ```apnscertificate.pem``` and ```privatekey.key``` to AirNotifier.
 10. Launch the server, no error message should appear.
 
 Possible error:
-The server loop on/off => firewall issue
+* The server loop on/off => firewall issue
 
-## MacOSX
+## Mac OSX
 
 1. Install Homebrew:
 ```
@@ -101,11 +101,10 @@ These are the command lines that I executed to install the all thing on my Mac. 
 brew install python
 sudo chown -R jerome /usr/local/lib
 brew link sqlite
-brew install python
+brew install mongodb
 pip install --upgrade distribute
 pip install --upgrade pip
 brew linkapps
-brew install mongodb
 ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents
 launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist
 sudo mkdir /var/airnotifier
