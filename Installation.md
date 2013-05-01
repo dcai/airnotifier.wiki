@@ -92,7 +92,6 @@ Possible error:
 The server loop on/off => firewall issue
 
 ## MacOSX
-The setup process being similar to Ubuntu (it was actually done on a Mac), I'll explain the Installation process only.
 
 1. Install Homebrew:
 ```
@@ -123,3 +122,5 @@ cp airnotifier.conf-sample airnotifier.conf
 python install.py
 python airnotifier.py
 ```
+
+3. The setup process is similar to the one explained for Ubuntu.
