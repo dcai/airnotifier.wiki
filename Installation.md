@@ -75,7 +75,7 @@ ps -ef | grep python
 ```
 openssl x509 -in apnscertificate.cer -inform der -out apnscertificate.pem
 ```
-6. From keychain export the private key in key.p12 (you'll need to enter an export password). This private key has for name what you enter as "Common name" in during the signing request generation,
+6. From keychain export the private key in privatekey.p12 (you'll need to enter an export password). This private key has for name what you enter as "Common name" in during the signing request generation,
 7. Extract the key from this p12 file:
 ```
 openssl pkcs12 -in privatekey.p12 -nocerts -out privatekey.key
