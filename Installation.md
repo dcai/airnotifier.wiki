@@ -65,12 +65,9 @@ Alternative to find the process running it:
 ps -ef | grep python
 ```
 
-### Try it out
-In your browser: http://YOUR_SERVER_IP:8801
-
 ### Set up Airnotifier
 
-1. Connect as admin/admin
+1. In your browser: http://YOUR_SERVER_IP:8801 - Connect as admin/admin
 2. Create a new application
 3. In the application page you need to upload the certificate + key. Follow the steps indicated in developer.apple.com to create a new Development Push Notification certificate. To summarize, in keychain you'll create a Signing Request file (it will also generate a public and private key) and upload it to developer.apple.com.
 4. Download the generated apnscertificate.cer and double click on it to install it in keychain.
