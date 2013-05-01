@@ -7,9 +7,6 @@
 sudo apt-get install python-pip python-dev build-essential
 sudo easy_install -U pip
 sudo pip install --upgrade pip
-sudo pip install --upgrade virtualenv
-sudo pip install tornado
-sudo pip install pymongo
 ```
 
 ### Install MongoDB
@@ -17,15 +14,13 @@ sudo pip install pymongo
 sudo apt-get install mongodb
 ```
 
-### Create directories
+### Create directories to store certificates and private keys
 ```
-sudo mkdir /var/airnotifier
-sudo mkdir /var/airnotifier/files
+sudo mkdir -p /var/airnotifier/files
 ```
 
 ### Git clone AirNotifier app
 ```
-cd ~/MYSELF/
 git clone git://github.com/dongsheng/airnotifier.git airnotifier
 cd airnotifier
 sudo pip install -r requirements.txt
@@ -56,7 +51,7 @@ sudo /sbin/iptables-restore < /etc/iptables.up.rules
 
 ### Start AirNotifier app
 ```
-sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.log &
+sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.err &
 ```
 Note: the server will start in the background (so the server doesn't get kill once the terminal is closed) . The log will be saved in airnotifier.log (you want a cron to clean it time to time as it's currently dev logging). To kill the process, run 'top' and kill the python job (hopefully you'll run only one python job).
 
@@ -65,7 +60,7 @@ Alternative to find the process running it:
 ps -ef | grep python
 ```
 
-### Set up Airnotifier
+### Set up AirNotifier
 
 1. In your browser: http://YOUR_SERVER_IP:8801 - Connect as admin/admin
 2. Create a new application
