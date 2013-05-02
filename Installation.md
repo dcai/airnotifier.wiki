@@ -88,7 +88,7 @@ openssl rsa -in privatekey.key -out privatekey.key
 
 ### Potential errors:
 * The APNS connection loop as "appname is online"/"appname is offline" => in the Airnotifier application setting page, check that the Production mode is Sandbox if you are using a development certificate.
-* You have an SSL PEM something error => confirm that your certificate is a pem (not a cert). See above instructions.
+* You have an SSL PEM something error => check that your certificate is a .pem (not a .cer). See above instructions.
 
 ## Mac OSX
 
