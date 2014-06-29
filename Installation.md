@@ -124,5 +124,5 @@ python airnotifier.py
 3. The setup process is similar to the one explained for Ubuntu.
 
 ## Testing that it works
-1. In the web interface, create an access keys for testing. Give it all permissions. It's not good behavior but for testing it's ok.
-2. Do some curl calls. Go to https://github.com/dongsheng/airnotifier/tree/master/test, open one of the curl test, modify it to match your installation. You have done your first API call. Well done!
+1. In the web interface, create an access keys for testing. Give it all permissions. It's not good behaviour but for testing it's ok.
+2. Do some curl calls. Go to https://github.com/airnotifier/airnotifier/tree/master/test, open one of the curl test, modify it to match your installation. You have done your first API call. Well done!
