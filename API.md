@@ -11,7 +11,7 @@ X-AN-APP-KEY: XXXXXXXXXXXX
 
 {
     "device": "ios",
-    "token": "FE66489F304DC75B8D6E8200DFF8A456E8DAEACEC428B427E9518741C92C6660",
+    "token": "FE66489F304DC75B8D6E8200DFF8A456E8D0",
     "alert": "Hello from AirNotifier",
     "sound": "Submarine.aiff",
     "badge": 1
