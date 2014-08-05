@@ -1,53 +1,66 @@
 ## Send Notifications
 
 ### POST
-URL: http://localhost:8000/notifications/
+URL: http://localhost:8000/api/v2/push
 
-    Accept:application/json
-    Host:localhost:8000
-    X-AN-APP-NAME: moodle
-    X-AN-APP-KEY: XXXXXXXXXXXX
+```
+Accept:application/json
+Host:localhost:8000
+X-AN-APP-NAME: moodle
+X-AN-APP-KEY: XXXXXXXXXXXX
 
-    alert=notification+message&token=xxxxxxxxxxxxxxxxxxxxxxxx
-
+{
+    "device": "ios",
+    "token": "FE66489F304DC75B8D6E8200DFF8A456E8DAEACEC428B427E9518741C92C6660",
+    "alert": "Hello from AirNotifier",
+    "sound": "Submarine.aiff",
+    "badge": 1
+}
+```
 ### Response
 
+```
+HTTP/1.1 202 ACCEPTED
+Content-Length: 16
+Content-Type: application/json; charset=utf-8
+Server: TornadoServer/2.2
+```
+
+## Tokens
+
+### Add
+
+```
+POST /api/v2/tokens
+Accept:application/json
+Host:localhost:8000
+X-AN-APP-NAME: moodle
+X-AN-APP-KEY: XXXXXXXXXXXX
+{
+  "device":"ios",
+  "token":"id192809sdfi23uwdifj",
+  "chanel":"default"
+}
+```
+### Response
+```
     HTTP/1.1 200 OK
     Content-Length: 16
     X-Powered-By: AirNotifier/1.0
     Content-Type: application/json; charset=utf-8
     Server: TornadoServer/2.2
-    {"status": "ok"}
-
-## Add Tokens
-
-### POST
-Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
-
-    Accept:application/json
-    Host:localhost:8000
-    X-AN-APP-NAME: moodle
-    X-AN-APP-KEY: XXXXXXXXXXXX
-
-### Response
-
-    HTTP/1.1 200 OK
-    Content-Length: 16
-    X-Powered-By: AirNotifier/1.0
-    Content-Type: application/json; charset=utf-8
-    Server: TornadoServer/2.2
-    {"status": "ok"}
-
-## Delete Tokens
+```
+## Delete
 
 ### Request (DELETE)
-Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
 
-    Accept:application/json
-    Host:localhost:8000
-    X-AN-APP-NAME: moodle
-    X-AN-APP-KEY: XXX
-
+```
+DELETE /api/v2/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
+Accept:application/json
+Host:localhost:8000
+X-AN-APP-NAME: moodle
+X-AN-APP-KEY: XXX
+```
 ### Response
 
     HTTP/1.1 200 OK
@@ -55,19 +68,3 @@ Request URL: http://localhost:8000/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
     X-Powered-By: AirNotifier/1.0
     Content-Type: application/json; charset=utf-8
     Server: TornadoServer/2.2
-    {"status": "ok"}
-
-## User management
-
-### Create user (POST)
-
-### Delete user (DELETE)
-
-### Update User (PATCH)
-
-
-## Data storage
-
-### Add data object
-
-### Delete Data object
