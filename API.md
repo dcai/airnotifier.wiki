@@ -26,9 +26,9 @@ Content-Type: application/json; charset=utf-8
 Server: TornadoServer/2.2
 ```
 
-## Tokens
+## Add tokens
 
-### Add
+### Request
 
 ```
 POST /api/v2/tokens
@@ -44,15 +44,15 @@ X-AN-APP-KEY: XXXXXXXXXXXX
 ```
 ### Response
 ```
-    HTTP/1.1 200 OK
-    Content-Length: 16
-    X-Powered-By: AirNotifier/1.0
-    Content-Type: application/json; charset=utf-8
-    Server: TornadoServer/2.2
+HTTP/1.1 200 OK
+Content-Length: 16
+X-Powered-By: AirNotifier/1.0
+Content-Type: application/json; charset=utf-8
+Server: TornadoServer/2.2
 ```
-## Delete
+## Delete token
 
-### Request (DELETE)
+### Request
 
 ```
 DELETE /api/v2/tokens/xxxxxxxxxxxxxxxxxxxxxxxx
