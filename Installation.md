@@ -36,8 +36,8 @@ sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.err
 
 ### Set up AirNotifier
 
-1. In your browser: http://YOUR_SERVER_IP:8801 - Connect as admin/admin
-2. Create a new application
+1. In your browser: http://YOUR_SERVER_IP:8801 - Login as admin/admin
+2. Create a new an application
 3. In the application page you need to upload the certificate + key. Follow the steps indicated in [developer.apple.com](http://developer.apple.com) to create a new **Development Push Notification certificate**. To summarize, in keychain you'll create a signing request file (it will also generate a public and private key) and upload it to [developer.apple.com](http://developer.apple.com).
 4. Download the generated ```apnscertificate.cer``` and double click on it to install it in keychain.
 5. Convert the ```apnscertificate.cer``` file into ```apnscertificate.pem``` file
