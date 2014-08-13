@@ -1,4 +1,4 @@
-Welcome to the airnotifier wiki!
+Welcome to the AirNotifier wiki!
 
 * [Deployment](https://github.com/dongsheng/airnotifier/wiki/Deployment)
 * [Installation](https://github.com/dongsheng/airnotifier/wiki/Installation)
