@@ -1,5 +1,3 @@
-(Credits to [Jerome Mouneyrac](https://github.com/mouneyrac))
-
 ### Install required ubuntu packages
 ```
 sudo apt-get install python-pip python-dev build-essential mongodb
@@ -79,3 +77,5 @@ Add:
 sudo /sbin/iptables -F
 sudo /sbin/iptables-restore < /etc/iptables.up.rules
 ```
+
+(Credits to [Jerome Mouneyrac](https://github.com/mouneyrac))
