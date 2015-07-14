@@ -1,6 +1,6 @@
 ### Install required ubuntu packages
 ```
-sudo apt-get install python-pip python-dev build-essential mongodb
+sudo apt-get install python-pip python-dev build-essential mongodb git
 ```
 
 ### Create directories to store certificates and private keys
