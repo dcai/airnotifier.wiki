@@ -47,14 +47,14 @@ openssl x509 -in aps_development.cer -inform der -out aps_development.pem
 * From keychain export the private key in ```privatekey.p12``` (you'll need to enter an export password). This private key has for name what you enter as "Common name" in during the signing request generation,
 * Extract the key from this p12 file:
 ```
-openssl pkcs12 -in privatekey.p12 -nocerts -out privatekey.key
+openssl pkcs12 -in Certificates.p12 -nocerts -out privatekey_with_password.key
 ```
 You'll have to enter the export password and add a new PEM phrase.
 * Remove the PEM phrase from the key:
 ```
-openssl rsa -in privatekey.key -out privatekey.key
+openssl rsa -in privatekey_with_password.key -out privatekey.key
 ```
-* Upload both ```apnscertificate.pem``` and ```privatekey.key``` to AirNotifier.
+* Upload both ```aps_development.pem``` and ```privatekey.key``` to AirNotifier.
 * Launch the server, no error message should appear.
 
 ##### Android push notification settings
