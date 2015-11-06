@@ -39,7 +39,7 @@ sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.err
 
 ##### iOS push notification settings
 * In the application page you need to upload the certificate + key. Follow the steps indicated in [developer.apple.com](http://developer.apple.com) to create a new **Development Push Notification certificate**. To summarize, in keychain you'll create a signing request file (it will also generate a public and private key) and upload it to [developer.apple.com](http://developer.apple.com).
-* Download the generated `apnscertificate.cer` and double click on it to install it in keychain.
+* Download the generated `aps_development.cer` and double click on it to install it in keychain.
 * Convert the `apnscertificate.cer` file into `apnscertificate.pem` file
 ```
 openssl x509 -in apnscertificate.cer -inform der -out apnscertificate.pem
