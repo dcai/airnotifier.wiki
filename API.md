@@ -1,5 +1,13 @@
 # AirNotifier API V2
 
+## Devices
+Each webservice request contains a "device" field. The supported values are:
+* ios
+* android
+* mpns
+* wns
+* sms
+
 ## Send Notifications
 
 ### POST
@@ -41,7 +49,7 @@ X-AN-APP-KEY: XXXXXXXXXXXX
 {
   "device":"ios",
   "token":"id192809sdfi23uwdifj",
-  "chanel":"default"
+  "channel":"default"
 }
 ```
 ### Response
