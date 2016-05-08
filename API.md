@@ -8,6 +8,11 @@ Each webservice request contains a "device" field. The supported values are:
 * wns
 * sms
 
+## Authentication
+Headers are used to authenticate the request. The headers are
+* X-AN-APP-NAME - The "short name" of the application you added to AirNotifier.
+* X-AN-APP-KEY - The access key you added to your application. One application can have multiple access keys each having its own set of webservice permissions. Make sure you pick the right one.
+
 ## Send Notifications
 
 ### POST
