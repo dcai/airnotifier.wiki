@@ -59,8 +59,8 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 
 ##### Android push notification settings
 
-* Create a Google Application [Set up a GCM Client App on Android](https://developers.google.com/mobile/add?platform=android)
-* Enable Google Cloud Messaging Service
+* [Set up a GCM Client App on Android](https://developers.google.com/mobile/add?platform=android)
+* Enable Google Cloud Messaging Service for the App
 * Copy and Paste the API Key and the Project number to your Airnotifier application settings accordingly
 
 
