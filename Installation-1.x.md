@@ -61,7 +61,7 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 
 * Create an firebase app from here: https://console.firebase.google.com/
 * Find the "Project ID" in project settings page: ```https://console.firebase.google.com/project/<<project-id>>/settings/general/```
-* Get the json key file from "Project settings" => "Service accounts", the generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
+* Get the json key file from "Project settings" => "Service accounts", then generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
 
 
 ##### WNS push notification settings
