@@ -60,18 +60,4 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 
 * Create an firebase app from here: https://console.firebase.google.com/
 * Find the "Project ID" in project settings page: ```https://console.firebase.google.com/project/<PROJECT-ID>/settings/general/```
-* Get the json key file from "Project settings" => "Service accounts", the generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
-
-# Set up iptables rules (optional)
-```
-sudo vim /etc/iptables.up.rules
-```
-Add:
-```
--A INPUT -p tcp -m state --state NEW,ESTABLISHED -s YOUR_SERVER_IP -d YOUR_SERVER_IP --dport 27017 -j ACCEPT
--A INPUT -p tcp -m state --state NEW --dport 8801 -j ACCEPT
-```
-```
-sudo /sbin/iptables -F
-sudo /sbin/iptables-restore < /etc/iptables.up.rules
-```
+* Get the json key file from "Project settings" => "Service accounts", then generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
