@@ -59,7 +59,7 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 ## Android FCM push notification settings
 
 * Create an firebase app from here: https://console.firebase.google.com/
-* Find the "Project ID" in project settings page: https://console.firebase.google.com/project/<PROJECT-ID>/settings/general/
+* Find the "Project ID" in project settings page: ```https://console.firebase.google.com/project/<PROJECT-ID>/settings/general/```
 * Get the json key file from "Project settings" => "Service accounts", the generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
 
 # Set up iptables rules (optional)
