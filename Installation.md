@@ -57,11 +57,11 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 * Upload both ```aps_development.pem``` and ```privatekey.key``` to AirNotifier.
 * Launch the server, no error message should appear.
 
-##### Android push notification settings
+##### Android FCM push notification settings
 
-* [Set up a GCM Client App on Android](https://developers.google.com/mobile/add?platform=android)
-* Enable google cloud messaging service for the App
-* Copy and paste the API key and the project number to your Airnotifier application settings accordingly
+* Create an firebase app from here: https://console.firebase.google.com/
+* Find the "Project ID" in project settings page: https://console.firebase.google.com/project/<<project0id>>/settings/general/
+* Get the json key file from "Project settings" => "Service accounts", the generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
 
 
 ##### WNS push notification settings
