@@ -1,6 +1,7 @@
 ### Install required ubuntu packages
 ```
-sudo apt-get install python-pip python-dev build-essential mongodb git
+sudo apt-get install python3-pip build-essential mongodb git
+sudo pip3 install pipenv
 ```
 
 ### Create directories to store certificates and private keys
@@ -11,25 +12,24 @@ sudo mkdir -p /var/airnotifier/pemdir
 ### Get AirNotifier app
 ```
 cd ~
-git clone git://github.com/airnotifier/airnotifier.git airnotifier
+git clone -b 2.x git://github.com/airnotifier/airnotifier.git airnotifier
 cd airnotifier
-# Install required python packages
-sudo pip install -r requirements.txt
+pipenv install --deploy
 ```
 
 ### Setup AirNotifier
 
-Copy ```airnotifier.conf-sample``` to ```airnotifier.conf```, and change the settings accordingly.
+Copy ```config.py-sample``` to ```config.py```, and change the settings accordingly.
 (change pemdir to /var/airnotifier/pemdir)
 
 Run the command below to set up the initial admin user:
 ```
-python install.py
+pipenv run ./install.py
 ```
 
 ### Start AirNotifier app
 ```
-sudo python airnotifier.py >> airnotifier.log 2>> airnotifier.err
+sudo python app.py >> airnotifier.log 2>> airnotifier.err
 ```
 
 ### Set up AirNotifier
@@ -63,12 +63,6 @@ openssl rsa -in privatekey_with_password.key -out privatekey.key
 * Find the "Project ID" in project settings page: https://console.firebase.google.com/project/<<project0id>>/settings/general/
 * Get the json key file from "Project settings" => "Service accounts", the generate the private key, download the json file, and copy paste content to airnotifier FCM settings.
 
-
-##### WNS push notification settings
-
-##### MPNS push notification settings
-
-
 ### Set up iptables rules (optional)
 ```
 sudo vim /etc/iptables.up.rules
@@ -82,5 +76,3 @@ Add:
 sudo /sbin/iptables -F
 sudo /sbin/iptables-restore < /etc/iptables.up.rules
 ```
-
-(Credits to [Jerome Mouneyrac](https://github.com/mouneyrac))
