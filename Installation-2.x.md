@@ -1,8 +1,12 @@
 # Install AirNotifier App Server
+
+## Install mongodb
+https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
 ## Install required ubuntu packages
 ```
-sudo apt-get install python3-pip build-essential mongodb git
-sudo pip3 install pipenv
+sudo apt-get install python3-pip build-essential git
+pip3 install pipenv --user
 ```
 
 ## Create directories to store certificates and private keys
