@@ -28,7 +28,7 @@ pipenv run ./install.py
 
 ## Starting AirNotifier app
 ```
-sudo python app.py >> airnotifier.log 2>> airnotifier.err
+sudo pipenv run ./app.py >> airnotifier.log 2>> airnotifier.err
 ```
 
 # Setting up AirNotifier in browser
