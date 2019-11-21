@@ -3,8 +3,9 @@
 ## Devices
 Each webservice request contains a "device" field. The supported values are:
 * ios
-* android
-* mpns
+* fcm
+* android-fcm
+* ios-fcm
 * wns
 * sms
 
@@ -83,14 +84,3 @@ X-AN-APP-KEY: XXX
     X-Powered-By: AirNotifier/1.0
     Content-Type: application/json; charset=utf-8
     Server: TornadoServer/2.2
-
-#Example using cURL
-All of the APIs above can be invoked using any programming language of choice. It is often very useful to quick validate if everything is working using curl
-
-Here is an example of adding a token and sending a "Hello" message using curl:
-
-```
-curl -H "Content-Type: application/json" -H "X-AN-APP-NAME:test" -H "X-AN-APP-KEY:480XXXXXXXXXXXXX" -X POST -d '{"device":"ios","token":"0e39d1c9fb2ff567d606XXXXXXXXXXXXXXX", "alert":"Hello"}' https://myserver:8801/api/v2/push -k
-```
- 
-The example above adds an iOS token to the app named 'test'. The X-AN-APP-KEY is your access token which you would have created in the UI. Note that I am using HTTPS with a self-signed certificate, hence the '-k' to curl. 
