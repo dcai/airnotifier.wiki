@@ -32,7 +32,7 @@ sudo pipenv run ./app.py >> airnotifier.log 2>> airnotifier.err
 
 # Setting up AirNotifier in browser
 
-* In your browser: http://your_server_ip_address:8801 - Login as admin/admin
+* In your browser: http://your_server_ip_address:8801 - Login as `admin@airnotifier`/`admin`
 * Create a new an application
 
 ## iOS push notification settings
