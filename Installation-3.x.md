@@ -12,7 +12,7 @@ pip3 install pipenv --user
 ## Download AirNotifier app
 ```
 cd ~
-git clone -b 2.x git://github.com/airnotifier/airnotifier.git airnotifier
+git clone -b master git://github.com/airnotifier/airnotifier.git airnotifier
 cd airnotifier
 pipenv install --deploy
 ```
@@ -37,6 +37,7 @@ sudo pipenv run ./app.py
 
 ## iOS push notification settings
 Please follow the steps in this page: https://developer.clevertap.com/docs/how-to-create-an-ios-apns-auth-key
+
 AirNotifier needs following values:
 - team id
 - your app's bundle id
