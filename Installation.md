@@ -1,10 +1,3 @@
-## Hosted AirNotifier Service
-If you need hosted AirNotifier Service to integrate with the most popular open source learning management system, please email friendlyrobotco@gmail.com.
-
-We have a range of hosting options :)
-
-***
-
 ## Installation Guide
 
 
